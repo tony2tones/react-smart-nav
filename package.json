@@ -1,6 +1,7 @@
 {
   "name": "react-smart-navbar",
   "version": "1.0.0",
+  "type": "module",
   "description": "A flexible React navbar component with nested navigation support",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
@@ -45,7 +46,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/react-smart-navbar"
+    "url": "https://github.com/tony2tones/react-smart-navbar"
+  },
+  "dependencies": {
+    "tslib": "^2.8.1"
   }
 }
-
